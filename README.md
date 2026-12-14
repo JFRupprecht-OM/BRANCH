@@ -15,13 +15,10 @@ Please use the **latest version**:
 
 ## Getting the code
 
-Clone this repository together with its submodule, then follow the
-installation steps in the `BRANCH_v1` README from inside that folder:
-
-```powershell
-git clone --recurse-submodules https://github.com/JFRupprecht-OM/BRANCH.git
-cd BRANCH/BRANCH_v1
-```
+To install BRANCH, follow
+[Install](https://github.com/JFRupprecht-OM/BRANCH_v1#install) in the
+`BRANCH_v1` README. Its command block starts by cloning this repository
+together with its submodule, so there is nothing to clone first.
 
 ## Repository structure
 
